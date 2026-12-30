@@ -1,0 +1,9 @@
+ID,NOME,COGNOME,CLASSE,MEDIA,NASCITA,CATEGORIA,GARE
+1,Mario,Rosso,3CLSA,8.0,2000-02-01,nera,56
+2,Anna,Milana,3DLSA,,,nera,33
+3,Luca,Marini,3DLSA,7.0,2003-05-04,bianca,21
+4,Elsa,Rizzolo,4DLSA,8.5,2003-03-22,bianca,18
+5,Marco,Baldini,,6,2001-02-01,bianca,20
+6,Silvio,Orlando,,,2001-11-21,gialla,30
+7,Mario,Rosso,4CLSA,9.8,2001-05-04,nera,70
+3,Luca,Marini,3DLSA,7.0,2003-05-04,bianca,10

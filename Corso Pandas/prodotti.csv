@@ -1,0 +1,6 @@
+,ProdottoID,Prodotto,Categoria,Peso,In_Stock
+0,P01,Cuffie BT,Elettronica,250g,True
+1,P02,Monitor 24,Elettronica,3200g,True
+2,P03,Quaderno A5,Cancelleria,180g,True
+3,P04,Lampada LED,Casa,900g,False
+4,P05,Zaino PC,Accessori,1100g,True
